@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PA-2</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+     form {
+      background-color: #ffffff;
+      padding: 35px 40px;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      width: 320px;
+    }
+    form h2 {
+      color: blue;
+      margin-top: 0;
+      margin-bottom: 10px;
+      text-align: center;
+      font-size: 22px;
+    }
+    label.field-label {
+      display: block;
+      margin-top: 20px;
+      font-size: 14px;
+      font-weight: bold;
+      color: #333;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+      border: none;
+      border-bottom: 1px solid #555;
+      background: transparent;
+      width: 100%;
+      padding: 8px 0;
+      font-size: 15px;
+      outline: none;
+      color: #333;
+    }
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="password"]:focus,
+    select:focus {
+      border-bottom: 2px solid #007BFF;
+    }
+    .inline-group {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #333;
+    }
+    .inline-group label {
+      margin-right: 15px;
+      cursor: pointer;
+    }
+   .checkbox-group {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #333;
+    }
+    .checkbox-group label {
+      display: block;
+      margin-top: 6px;
+      cursor: pointer;
+    }
+    button[type="submit"] {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background-color: blue;
+      color: #ffffff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+ <form>
+    <h2>Student Registration Form</h2>
+    <label class="field-label" for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label class="field-label" for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label class="field-label" for="password">Password</label>
+    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+    <label class="field-label">Gender</label>
+    <div class="inline-group">
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+    </div>
+
+    <label class="field-label" for="course">Course</label>
+    <select id="course" name="course">
+      <option value="" disabled selected>Select your course</option>
+      <option value="btech">B.Tech</option>
+      <option value="bca">BCA</option>
+      <option value="bsc">B.Sc</option>
+      <option value="mca">MCA</option>
+    </select>
+
+    <div class="checkbox-group">
+      <input type="checkbox" id="agree" name="agree" required>
+      <label for="agree">I agree to the terms and conditions.</label>
+    </div>
+    <button type="submit">Register</button>
+  </form>
+
+</body>
+</html>
